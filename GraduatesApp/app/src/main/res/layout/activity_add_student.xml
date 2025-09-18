@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/editTextName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ФИО"/>
+
+        <EditText
+            android:id="@+id/editTextGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Группа"/>
+
+        <EditText
+            android:id="@+id/editTextProgram"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Программа"/>
+
+        <EditText
+            android:id="@+id/editTextCurator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Куратор"/>
+
+        <EditText
+            android:id="@+id/editTextGradYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Год выпуска"
+            android:inputType="number"/>
+
+        <Button
+            android:id="@+id/buttonSaveStudent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сохранить"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
